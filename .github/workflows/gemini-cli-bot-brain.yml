@@ -37,7 +37,7 @@ jobs:
     name: 'Brain (Reasoning Layer)'
     runs-on: 'ubuntu-latest'
     if: |
-      github.repository == 'google-gemini/gemini-cli' && (
+      github.repository == 'simson-xyz314/gemini-cli' && (
         github.event_name == 'schedule' ||
         (github.event_name == 'workflow_dispatch' && github.event.inputs.run_interactive != 'true') ||
         (github.event_name == 'workflow_dispatch' && github.event.inputs.run_interactive == 'true') ||
